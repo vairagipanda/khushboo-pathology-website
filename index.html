@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Khushboo Pathology | Trusted Diagnostic Lab &amp; Blood Tests</title>
+    <meta name="description" content="Khushboo Pathology — accurate, affordable diagnostic testing. Blood tests, thyroid, diabetes, lipid profile, urine tests and home sample collection. Book an appointment on WhatsApp." />
+    <meta name="keywords" content="pathology lab, blood test, diagnostic centre, thyroid test, diabetes test, lipid profile, home sample collection, Khushboo Pathology" />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Khushboo Pathology" />
+
+    <!-- Icons -->
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#5e171f" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Khushboo Pathology" />
+    <meta property="og:title" content="Khushboo Pathology | Trusted Diagnostic Lab &amp; Blood Tests" />
+    <meta property="og:description" content="Accurate, affordable diagnostic testing with home sample collection. Book your test on WhatsApp." />
+    <meta property="og:url" content="https://khushboo-pathology.netlify.app/" />
+    <meta property="og:image" content="https://khushboo-pathology.netlify.app/icon-512.png" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Khushboo Pathology | Trusted Diagnostic Lab" />
+    <meta name="twitter:description" content="Accurate, affordable diagnostic testing with home sample collection. Book your test on WhatsApp." />
+    <meta name="twitter:image" content="https://khushboo-pathology.netlify.app/icon-512.png" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "DiagnosticLab",
+      "@id": "https://khushboo-pathology.netlify.app/#lab",
+      "name": "Khushboo Pathology",
+      "url": "https://khushboo-pathology.netlify.app/",
+      "logo": "https://khushboo-pathology.netlify.app/icon-512.png",
+      "image": "https://khushboo-pathology.netlify.app/icon-512.png",
+      "description": "Trusted neighbourhood pathology laboratory offering blood tests, thyroid, diabetes and lipid profiles, urine tests, health packages and home sample collection.",
+      "telephone": "+918100904807",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "[Your street address]",
+        "addressLocality": "[Your city]",
+        "addressRegion": "[Your state]",
+        "postalCode": "[PIN code]",
+        "addressCountry": "IN"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+          "opens": "07:00",
+          "closes": "20:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "07:30",
+          "closes": "13:00"
+        }
+      ],
+      "medicalSpecialty": "Pathology",
+      "availableService": [
+        { "@type": "MedicalTest", "name": "Complete Blood Count (CBC)" },
+        { "@type": "MedicalTest", "name": "Blood Sugar & Diabetes Profile (FBS, PPBS, HbA1c)" },
+        { "@type": "MedicalTest", "name": "Thyroid Profile (T3, T4, TSH)" },
+        { "@type": "MedicalTest", "name": "Lipid Profile" },
+        { "@type": "MedicalTest", "name": "Liver Function Test (LFT)" },
+        { "@type": "MedicalTest", "name": "Kidney Function Test (KFT)" },
+        { "@type": "MedicalTest", "name": "Urine Routine & Microscopy" },
+        { "@type": "MedicalTest", "name": "Vitamin D & Vitamin B12" },
+        { "@type": "MedicalTest", "name": "Fever Panel (Dengue, Malaria, Typhoid)" },
+        { "@type": "MedicalTest", "name": "Home Sample Collection" }
+      ],
+      "potentialAction": {
+        "@type": "ReserveAction",
+        "target": "https://khushboo-pathology.netlify.app/book-appointment",
+        "name": "Book an Appointment"
+      }
+    }
+    </script>
+
+    <script>
+      // Apply saved theme before paint to avoid flash
+      (function () {
+        try {
+          var t = localStorage.getItem('kpc-theme');
+          if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', t);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

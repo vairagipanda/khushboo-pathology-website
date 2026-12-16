@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://khushboo-pathology.netlify.app/sitemap.xml
