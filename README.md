@@ -44,4 +44,4 @@ For full customization, deployment, and usage details, see [HOW_TO_RUN.md](./HOW
 
 **Abikram Mondal**  
 Website: <https://abikrammondal.com>  
-GitHub: [@abikrammondal](https://github.com/abikrammondal)
+GitHub: [@vairagipanda](https://github.com/vairagipanda)
